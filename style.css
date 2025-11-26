@@ -1,0 +1,291 @@
+/* =========================================================
+   RESET & GLOBAL
+========================================================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #000;
+}
+
+.ktm-wrapper {
+    padding: 20px;
+}
+
+/* =========================================================
+   KARTU KTM (Container + Watermark)
+========================================================= */
+.ktm-card {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    background:
+        linear-gradient(to right, rgba(26, 61, 122, 0.02) 1px, transparent 1px),
+        #ffffff;
+    background-size: 36px 100%;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.ktm-card::before {
+    content: "UNIVERSITAS\A PERJUANGAN";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 28px;
+    font-weight: bold;
+    color: rgba(26, 61, 122, 0.04);
+    line-height: 1.4;
+    text-align: center;
+    white-space: pre;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* =========================================================
+   HEADER (Bagian Biru Atas)
+========================================================= */
+.header-blue {
+    background:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        #1a3d7a;
+    background-size: 20px 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 12px 24px;
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    width: 80px;
+    border-radius: 8px;
+    padding: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.univ-name h1 {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.univ-name p {
+    margin: 4px 0 0;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* =========================================================
+   KONTEN UTAMA (Foto + Info)
+========================================================= */
+.content {
+    display: flex;
+    gap: 20px;
+    padding: 15px 24px;
+    align-items: flex-start;
+    position: relative;
+    z-index: 1;
+}
+
+/* ---- Foto ---- */
+.photo-frame {
+    width: 160px;
+    height: 150px;
+    background: #f9fbff;
+    border: 1px solid #e0e7ff;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.avatar {
+    width: 100%;
+    height: 140%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* ---- Info ---- */
+.info {
+    flex-grow: 1;
+    padding: 16px;
+    background: #ffffff;
+    border-radius: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.info p {
+    margin: 8px 0;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.info p strong {
+    width: 70px;
+    flex-shrink: 0;
+    color: #1a3d7a;
+    font-weight: 600;
+}
+
+/* =========================================================
+   QR CODE
+========================================================= */
+.qr-code {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.qr-img {
+    width: 80px;
+    height: 80px;
+    background: white;
+    padding: 6px;
+    border: 1px solid #e0e7ff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+.footer-blue {
+    background:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        #1a3d7a;
+    background-size: 20px 100%;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    padding: 6px 24px;
+    line-height: 1.4;
+    border-radius: 0 0 16px 16px;
+    z-index: 1;
+    position: relative;
+}
+
+/* =========================================================
+   TOMBOL AKSI (CETAK, DOWNLOAD, KEMBALI)
+========================================================= */
+.ktm-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 24px;
+    flex-wrap: wrap;
+}
+
+.ktm-actions .btn-print,
+.ktm-actions .btn-download,
+.btn-back {
+    min-width: 160px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* Warna Tombol */
+.btn-print {
+    background: #1a2a6c;
+    color: white;
+}
+
+.btn-print:hover {
+    background: #0d1b4a;
+}
+
+.btn-download {
+    background: #e91e63;
+    color: white;
+}
+
+.btn-download:hover {
+    background: #c2185b;
+}
+
+.btn-back {
+    background: #2e7d32;
+    color: white;
+}
+
+.btn-back:hover {
+    background: #1b5e20;
+}
+
+/* =========================================================
+   PRINT MODE
+========================================================= */
+@media print {
+
+    .ktm-actions,
+    .btn-back {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    .ktm-wrapper {
+        padding: 0;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width: 600px) {
+
+    .content {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .photo-frame {
+        width: 140px;
+        height: 180px;
+        margin: 0 auto;
+    }
+
+    .info {
+        text-align: left;
+    }
+
+    .info strong {
+        width: auto;
+    }
+
+    .qr-code {
+        justify-content: center;
+    }
+
+    .ktm-card::before {
+        font-size: 32px;
+    }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Cetak KTM</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="form-box">
+    <header class="page-header">
+      <img src="logo.png" alt="Logo Universitas Perjuangan" class="header-logo">
+      <div class="header-text">
+        <h1>Kartu Tanda Mahasiswa (KTM)</h1>
+        <p>Universitas Perjuangan</p>
+      </div>
+    </header>
+    <h2>Formulir Cetak KTM</h2>
+    <form method="POST" action="cetak_ktm.php">
+      <label for="nim"><i class="fas fa-id-card"></i> NIM</label>
+      <input type="text" id="nim" name="nim" required>
+
+      <label for="nama"><i class="fas fa-user"></i> Nama Lengkap</label>
+      <input type="text" id="nama" name="nama" required>
+
+      <label for="jenis_kelamin"><i class="fas fa-venus-mars"></i> Jenis Kelamin</label>
+      <select id="jenis_kelamin" name="jenis_kelamin" required>
+        <option value="">Pilih...</option>
+        <option value="Laki-laki">Laki-laki</option>
+        <option value="Perempuan">Perempuan</option>
+      </select>
+
+      <label for="tempat_lahir"><i class="fas fa-map-marker-alt"></i> Tempat Lahir</label>
+      <input type="text" id="tempat_lahir" name="tempat_lahir" required>
+
+      <label for="tanggal_lahir"><i class="fas fa-calendar-alt"></i> Tanggal Lahir</label>
+      <input type="date" id="tanggal_lahir" name="tanggal_lahir" required>
+
+      <label for="prodi"><i class="fas fa-graduation-cap"></i> Program Studi</label>
+      <select id="prodi" name="prodi" required>
+        <option value="">Pilih...</option>
+        <option value="Teknik Informatika">Teknik Informatika</option>
+        <option value="Teknik Sipil">Teknik Sipil</option>
+        <option value="Agro Teknologi">Agro Teknologi</option>
+        <option value="Agri Bisnis">Agri Bisnis</option>
+      </select>
+
+      <button type="submit"><i class="fas fa-print"></i> Cetak Kartu Mahasiswa</button>
+    </form>
+  </div>
+</body>
+
+</html>
